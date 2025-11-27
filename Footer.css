@@ -1,0 +1,14 @@
+.footer {
+  background: #002244;
+  color: white;
+  padding: 2rem;
+}
+.footer-columns {
+  display: flex;
+  justify-content: space-between;
+}
+.footer-bottom {
+  text-align: center;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+}
